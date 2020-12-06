@@ -1,0 +1,6 @@
+Welcome to the FragmentQR wiki!
+
+Confused?
+Check out the [yellow-background][FAQ](https://github.com/y330/FragmentQR/wiki/FAQ)
+
+[red]#Obvious# and [big red yellow-background]*very obvious*.
