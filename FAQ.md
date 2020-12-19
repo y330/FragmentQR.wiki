@@ -1,5 +1,6 @@
 ## FAQ
 
+Report your issue [here](https://github.com/y330/FragmentQR/wiki/FAQ)
 
 ### **What are Text Fragments?**
 
