@@ -1,8 +1,8 @@
-Welcome to the FragmentQR wiki!
+Thanks for installing FragmentQR!
 
-Confused?
-Check out the 
+If you are interested in getting started, check out our wiki's pages below.
 
 
-[FAQ](https://github.com/y330/FragmentQR/wiki/FAQ)
+- Frequently asked questions: [FAQ](https://github.com/y330/FragmentQR/wiki/FAQ).
+- Coming soon
 
