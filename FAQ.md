@@ -7,16 +7,17 @@ You can install it from the **Chrome Web Store** or **Microsoft Edge Add-ons**:
 1. [Install on the Chrome Web Store](https://bit.ly/FQRinstall)
 2. [Install from Microsoft Edge Add-ons](https://bit.ly/FQRinstall_edge)
 
-
-
-## What inspired the developer to make this browser extension?
-
- 1. Inspired by [Link to text fragment](https://chrome.google.com/webstore/detail/link-to-text-fragment/pbcodcjpfjdpcineamnnmbkkmkdpajjg)
- 
-
 ## Any upcoming changes I should take note of?
 
 - yes, stay tuned.
+
+## How do I use the extension?
+
+Coming soon
+
+
+
+
 
 ## More Info
 
