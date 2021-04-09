@@ -51,8 +51,7 @@ Install on the Microsoft Edge Add-ons store: [FragmentQR - Microsoft Edge Addons
 
 **Privacy policy**
 
-I, the developer, attest to the claim that the browser extension FragmentQR does not collect any personal identification information of users whatsoever, and that all other data is stored locally on the user's device.
-
+As the developers of FragmentQR the chromium extension, we guarantee the integrity of your data, should we collect any in the future. Currently, FragmentQR does not collect any personal identification information of users whatsoever, except for the users browsing history, which is stored locally on the user's computer.
 
 
 ---- 
