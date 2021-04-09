@@ -16,8 +16,7 @@ You can install it from the **Chrome Web Store** or **Microsoft Edge Add-ons**:
 
 ## Any upcoming changes I should take note of?
 
-I am doing some dangerous experimenting🧪 with ReactJS for the UI and python for some of the scripts😎.
-
+- yes, stay tuned.
 
 ## More Info
 
@@ -26,12 +25,12 @@ I am doing some dangerous experimenting🧪 with ReactJS for the UI and python f
 [**View source code**](/FragmentQR): I added comments to the majority of so feel free to check them out.
 
 
-[**FragmentQR website**](https://y330.github.io/FragmentQR): Includes a visual tutorial on how to use FragmentQR. Go check it out.
+[**FragmentQR website**](https://y330.github.io/FragmentQR): May include a visual tutorial on how to use FragmentQR
 
 **Article about text fragments**: [Boldly link where no one has linked before: Text Fragments](https://web.dev/text-fragments/#:~:text=Boldly%20link%20where%20no%20one%20has%20linked%20before:%20Text%20Fragments)
 
-Similar extensions: 
- 1. Inspired by [Link to text fragment](https://chrome.google.com/webstore/detail/link-to-text-fragment/pbcodcjpfjdpcineamnnmbkkmkdpajjg)
+Other text fragment extensions: 
+ 1. [Link to text fragment](https://chrome.google.com/webstore/detail/link-to-text-fragment/pbcodcjpfjdpcineamnnmbkkmkdpajjg)
  2. [STTF Url Generator](https://chrome.google.com/webstore/detail/sttf-url-generator/mlihnffnlcfgjkkmigdgahgpfpfddafo)
 
 
@@ -60,7 +59,7 @@ I, the developer, attest to the claim that the browser extension FragmentQR does
 
 
  
-**Copyright © 2020 Yonah Aviv**. Licensed under the [MIT License](https://raw.githubusercontent.com/y330/FragmentQR/master/LICENSE)
+**Copyright © 2021 Yonah Aviv**. Licensed under the [MIT License](https://raw.githubusercontent.com/y330/FragmentQR/master/LICENSE)
 
 
 
