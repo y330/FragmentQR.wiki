@@ -13,8 +13,9 @@ You can install it from the **Chrome Web Store** or **Microsoft Edge Add-ons**:
 
 ## How do I use the extension?
 
-Coming soon
-
+- select text
+- context menu --> "copy text fragment. next: open popup", which will copy a link to the selected text to your clipboard
+- (optional)open popup and paste into text area to generate QR code
 
 
 
